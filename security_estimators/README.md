@@ -110,5 +110,5 @@ The output CSV contains `paper\_log2\_cost`, `recomputed\_log2\_cost`, `differen
 
 ## Limitations
 
-The scripts implement complexity estimators and finite combinatorial optimizations. They do not generate a public SBHash matrix, find actual cryptographic collisions or preimages. The models include distributional, list-independence, semi-regularity, and algebraic-cost assumptions as described above. The results should be reported as estimates within the stated attack models. 
+The scripts implement complexity estimators and finite combinatorial optimizations. They do not generate a public SBHash matrix, find actual cryptographic collisions or preimages. The models include distributional, list-independence, semi-regularity, and algebraic-cost assumptions as described above.
 
