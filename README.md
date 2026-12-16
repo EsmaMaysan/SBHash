@@ -35,7 +35,7 @@ hash\_collision\_implies\_compression\_collision
 
 ## Assumptions and limits of formal verification
 
-The source explicitly declares these interface axioms (among its definitions and proved lemmas):
+We explicitly declare these interface axioms (among its definitions and proved lemmas):
 
 ```text
 symbol\_of\_byte\_spec
@@ -47,7 +47,7 @@ preprocess\_valid
 preprocess\_aligned\_suffix\_free
 ```
 
-In particular, `preprocess\_aligned\_suffix\_free` is **assumed inside EasyCrypt**. The paper argues this property mathematically for the preprocessing design, but the uploaded EasyCrypt development does not establish it from a fully implemented SHA-2-style padding/scheduling routine. Similarly, `pack\_state\_injective` is axiomatized rather than proved from a concrete byte-list packing implementation. The results are conditional on these assumptions.
+In particular, `preprocess\_aligned\_suffix\_free` is **assumed inside EasyCrypt**. In the paper we argue this property mathematically for the preprocessing design, but the uploaded EasyCrypt development does not establish it from a fully implemented SHA-2-style padding/scheduling routine. Similarly, `pack\_state\_injective` is axiomatized rather than proved from a concrete byte-list packing implementation. The results are conditional on these assumptions.
 
 ## Quick proof check under WSL
 
@@ -65,7 +65,7 @@ A return code of `0` indicates that this invocation completed successfully; save
 
 
 
-For better reproducibility, archive the actual version manifest and compilation transcript from the author's WSL system:
+For better reproducibility, archive the actual version manifest and compilation transcript:
 
 ```bash
 cat /etc/os-release
