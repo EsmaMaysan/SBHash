@@ -47,8 +47,6 @@ These commands follow the Git-pin installation approach. Because the pin is to a
 
 ## 5\. Install an SMT solver and configure Why3
 
-The historical installation used:
-
 ```bash
 opam install alt-ergo
 eval "$(opam env)"
