@@ -2,7 +2,7 @@
 
 This reproducibility package accompanies the manuscript **Syndrome-Based Hashing over Prime Fields**. It contains the EasyCrypt formal model, a WSL/Ubuntu installation guide, and instructions for checking the proof locally.
 
-The EasyCrypt development proves that a whole-hash collision implies a collision in the round function and then in the compression function, **under the explicit interface assumptions of the formal model**. It does *not* formalize the concrete matrix multiplication, prove regular syndrome-decoding hardness, or prove a concrete 128-bit security level.
+The EasyCrypt development proves that a whole-hash collision implies a collision in the round function and then in the compression function, **under the explicit interface assumptions of the formal model**. 
 
 ## Archive contents
 
