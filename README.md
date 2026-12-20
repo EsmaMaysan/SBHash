@@ -1,6 +1,7 @@
 # SBHash: Machine-checked collision-reduction proof
 
-This reproducibility package accompanies the manuscript **Syndrome-Based Hashing over Prime Fields**. It contains the EasyCrypt formal model, a WSL/Ubuntu installation guide, and instructions for checking the proof locally.
+This reproducibility package accompanies the manuscript **SBHASH: COEFFICIENT-VALUED SYNDROME-BASED
+HASHING OVER PRIME FIELDS**. It contains the EasyCrypt formal model, a WSL/Ubuntu installation guide, and instructions for checking the proof locally.
 
 The EasyCrypt development proves that a whole-hash collision implies a collision in the round function and then in the compression function, **under the explicit interface assumptions of the formal model**. 
 
